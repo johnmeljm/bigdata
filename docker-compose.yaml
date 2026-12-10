@@ -1,4 +1,5 @@
 # docker network create bigdata
+name: bigdata
 services:
   minio:
     container_name: minio
@@ -36,6 +37,7 @@ services:
     container_name: jobmanager
     image: jobmanager
     build: .
+    restart: always
     command: jobmanager
     environment:
       - |
@@ -50,6 +52,7 @@ services:
     container_name: taskmanager
     image: taskmanager
     build: .
+    restart: always
     command: taskmanager
     environment:
       - |
@@ -64,6 +67,7 @@ services:
   trino:
     container_name: trino
     image: trinodb/trino:latest
+    restart: always
     volumes:
       - ./trino/catalog:/etc/trino/catalog
     ports:
