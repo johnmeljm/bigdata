@@ -1,3 +1,21 @@
+# 环境变量:忽略真实配置,保留 .env.example 模板
 .env
-data
-.idea
+.env.*
+!.env.example
+
+# 运行数据卷(MinIO / Postgres 持久化数据)
+/data/
+
+# Trino catalog 真实配置,模板 properties.example 保留在仓库中
+trino/catalog/*.properties
+
+# IDE
+.idea/
+.vscode/
+
+# 操作系统垃圾文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log

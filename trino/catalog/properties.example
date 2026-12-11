@@ -2,11 +2,11 @@ connector.name=iceberg
 iceberg.catalog.type=jdbc
 
 iceberg.jdbc-catalog.driver-class=org.postgresql.Driver
-iceberg.jdbc-catalog.connection-url=jdbc:postgresql://postgres:5432/analysewarehouse
+iceberg.jdbc-catalog.connection-url=jdbc:postgresql://postgres:5432/<example>
 iceberg.jdbc-catalog.connection-user=pgadmin
 iceberg.jdbc-catalog.connection-password=pgadmin_pwd
-iceberg.jdbc-catalog.catalog-name=analysewarehouse
-iceberg.jdbc-catalog.default-warehouse-dir=s3://analysewarehouse
+iceberg.jdbc-catalog.catalog-name=<example>
+iceberg.jdbc-catalog.default-warehouse-dir=s3://<example>
 
 fs.native-s3.enabled=true
 s3.endpoint=http://minio:9000
