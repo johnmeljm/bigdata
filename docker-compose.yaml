@@ -71,7 +71,7 @@ services:
     volumes:
       - ./trino/catalog:/etc/trino/catalog
     ports:
-      - "8080:8080"
+      - "6080:8080"
     networks:
       - bigdata
 
